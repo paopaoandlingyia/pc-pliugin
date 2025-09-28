@@ -1,0 +1,24 @@
+{
+  "name": "pc-plugin",
+  "version": "1.0.0",
+  "description": "A powerful chatbot plugin with conversation management and tool integration",
+  "type": "module",
+  "main": "chatbot.js",
+  "scripts": {
+    "start": "node chatbot.js"
+  },
+  "keywords": [
+    "chatbot",
+    "redis",
+    "tools",
+    "conversation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ioredis": "^5.3.2",
+    "node-fetch": "^3.3.2",
+    "sharp": "^0.33.2",
+    "node-cron": "^3.0.3"
+  }
+}
